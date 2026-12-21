@@ -1,0 +1,3 @@
+/.eval-local/
+__pycache__/
+.env
